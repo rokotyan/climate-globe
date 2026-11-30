@@ -1,11 +1,11 @@
 {
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "layers": {
     "co2": {
-      "value": 428.8,
+      "value": 429.2,
       "trend": 428.4,
       "unit": "ppm",
-      "asOf": "22 Nov 2026",
+      "asOf": "29 Nov 2026",
       "note": "surface",
       "source": "NOAA GML global marine surface",
       "url": "https://gml.noaa.gov/ccgg/trends/global.html"
@@ -22,7 +22,7 @@
     "temp": {
       "value": 14.4,
       "unit": "°C",
-      "asOf": "17 Nov 2026",
+      "asOf": "24 Nov 2026",
       "note": "latest",
       "source": "ERA5 daily 2 m air temperature, via Climate Reanalyzer",
       "url": "https://climatereanalyzer.org/clim/t2_daily/"
